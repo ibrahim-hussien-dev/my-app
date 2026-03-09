@@ -1,0 +1,24 @@
+<section class="card border-0 shadow-lg intro-card">
+  <div class="card-body p-4 p-md-5">
+    <p class="text-uppercase small fw-semibold text-info mb-2">
+      <i class="fa-solid fa-code me-2"></i>
+      Software Engineer Portfolio
+    </p>
+    <h1 class="display-5 fw-bold mb-3">
+      Building full-stack MEARN products with clean UX.
+    </h1>
+    <p class="lead text-light-emphasis mb-4">
+      I design web apps end-to-end: scalable APIs, reliable data models, and
+      responsive client experiences.
+    </p>
+
+    <div class="row g-3">
+      <div class="col-md-6" *ngFor="let item of highlights">
+        <div class="skill-chip rounded-3 px-3 py-2">
+          <i class="fa-solid fa-bolt me-2 text-warning"></i>
+          {{ item }}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

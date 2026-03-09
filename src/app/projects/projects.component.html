@@ -1,0 +1,21 @@
+<section>
+  <div class="d-flex align-items-center mb-4">
+    <i class="fa-solid fa-layer-group text-info fs-4 me-2"></i>
+    <h2 class="h3 mb-0 text-light">Featured Projects</h2>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-4" *ngFor="let project of projects">
+      <article class="card h-100 border-0 shadow-sm project-card">
+        <div class="card-body">
+          <h3 class="h5 fw-bold text-white mb-2">{{ project.title }}</h3>
+          <p class="small text-info mb-2">
+            <i class="fa-solid fa-microchip me-2"></i>
+            {{ project.stack }}
+          </p>
+          <p class="text-secondary mb-0">{{ project.summary }}</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
